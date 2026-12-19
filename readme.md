@@ -10,9 +10,9 @@
 
 Running the Game:
 
-[game.json](8-Bit%20Guitarist/game.json)
+[game.json](game.json)
 
-[song.zip](8-Bit%20Guitarist/song.zip)
+[song.zip](song.zip)
 
 1. To run the game, you must have a game.json file similar to the on I have developed.
 2. Song and Sprite assets should be placed in the “./assets/” folder.
