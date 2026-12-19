@@ -1,43 +1,47 @@
+# 8-Bit Guitarist
 
-## Game/Engine Publicity
+[https://youtu.be/MLVWEoyJiLY](https://youtu.be/MLVWEoyJiLY)
 
-[https://8bitguitarist.com](https://8bitguitarist.com)
+![B4DBBA18-AAE6-4F33-89F4-C3FE5B2BDA1D.png](8-Bit%20Guitarist/B4DBBA18-AAE6-4F33-89F4-C3FE5B2BDA1D.png)
 
-## Compilation Instructions
+![970B1DE8-C7E2-419D-BF21-E8987CBD8EA6.png](8-Bit%20Guitarist/970B1DE8-C7E2-419D-BF21-E8987CBD8EA6.png)
 
-*Please edit if there are any special build instructions beyond running `dub`*
+![24775FD6-3303-4B21-A69F-3F11275ECEE4.png](8-Bit%20Guitarist/24775FD6-3303-4B21-A69F-3F11275ECEE4.png)
 
-## Add any additional notes here
+Architecture Diagram: 
 
-*your additional notes, or things ULA/TF/Instructors should know*
+[Architecture Diagram.pdf](8-Bit%20Guitarist/Architecture_Diagram.pdf)
 
-## Project Hieararchy
+Running the Game:
 
-In the future, other engineers may take a look at your project, so I would recommend to keep it organized given the following requirements below. Forming some good organization habits now will help us later on when our project grows as well. These are the required files you should have 
+[game.json](8-Bit%20Guitarist/game.json)
 
-### ./Engine Directory Organization
+[song.zip](8-Bit%20Guitarist/song.zip)
 
-- Game
-    - The folder where your game specific code goes demonstrating your engine (or perhaps if you have multiple games to showcase, one folder per game).
-- Docs 
-    - Source Code Documentation
-- Assets
-    - Art assets (With the Sub directories music, sound, images, and anything else)
-- 'source' or 'src'
-    - source code(.d files) The make file or any build scripts that automate the building of your project should reside here.
-- include
-    - header files(.di files if needed, or any C header files if you used importC)
-- lib
-    - libraries (.so, .dll, .a, .dylib files). Note this is a good place to put SDL if you are doing a static build
-- bin
-    - This is the directory where your built executable(.exe for windows, .app for Mac, or a.out for Linux) and any additional generated files are put after each build.
-- EngineBuild (Optional)
-    - You may optionally put a .zip to you final deliverable. One should be able to copy and paste this directory, and only this directory onto another machine and be able to run the game. This is optional because for this course we will be building your projects from source. However, in the game industry it is useful to always have a build of a game ready for testers, thus a game project hieararchy would likely have this directory in a repo or other storage medium.
-- ThirdParty
-    - Code that you have not written if any. 
+1. To run the game, you must have a game.json file similar to the on I have developed.
+2. Song and Sprite assets should be placed in the “./assets/” folder.
+3. Sprites should be placed into a folder called “sprites” inside the ./assets/” folder.
+4. Songs should be placed into a folder called “songs” inside the ./assets/” folder.
+5. Songs should follow a similar structure to the example provided above.
+6.  To run the game run dub — “./filepath/to/game.json”.
+7. It does not matter where the “game.json” file is inside your directory as long as it is inside your directory and a relative filepath exists.
 
-**Note: For the final project you may add additional directories if you like, for example for your game which demonstrates your engine works.** 
+Playing the Game:
 
-**Additional Notes:** 
+1. This game can be played with the Guitar Hero Xplorer Xbox 360 Controller using the Xenon 360 Driver: https://github.com/Vesanerie/Xenon360.
+2. This game can also be played with the CRKD Gibson SG Guitar and the firmware that comes with the guitar and its corresponding mobile application.
+3. One notable exception is that there can only be one and only one Guitar Hero Xplorer controller.  
+4. When working with the Guitar Hero Xplorer controller, it will always be Player One using the “asjkl” keys, corresponding to green, red, yellow, blue, and orange, respectively.  This makes is such that player two will have to play either on the keyboard or on the CRKD Gibson SG Guitar.
+5. This game can also be played using the keyboard.
+    1. For Player One, the “asdfg” keys correspond to green, red, yellow, blue, and orange, respectively.  
+    2. For Player Two, the “zxcvb” keys correspond to green, red, yellow, blue, and orange, respectively.
 
-1. src and include should only contain ".d" or ".di" files. Why? It makes it very fast to do a backup of your game project as one example. Secondly, binary files that are generated often clutter up directories. I should not see any binaries in your repository, you may use a '.gitignore' file to help prevent this automatically. 
+Post-Mortem:
+
+If I had eight more weeks to work with this game, there are a lot of changes and improvements that I would make.  The first improvement that I would like to make is to incorporate the strumming feature that comes with the guitar.  Another improvement that I would make would be to add more types of notes.  In addition to the closed notes that are currently included in the video game, I would include held notes that have the player hold down the guitar keys to get points.  Furthermore, I would make the player strum with holding the keys down for closed notes, and introduce closed notes where the player does not need to strum, but needs to hold down the note.  I would also add a difficulty setting such that each player can select his or her own difficulty setting.  With more time, I would like to include a setting option for the user to “flip” or “mirror” the setting of the notes for players that play guitar left-handed.  The current iteration of the video game only supports right-handed players.   If I had more time to develop this video game, I would also incorporate the whammy and tilt bar with power ups, in game.  I would take some time to develop and add more sprites and animation to my video game.  Finally, I would greatly expand the setlist to include more artists and musical genres.
+
+Overall, I felt like this development experience was a success.  I developed this game as a solo developer, and even given that, I feel like I was able to accomplish a lot.  I set out to develop this game with a vision of a game I played when I was a younger child.  I feel like I did Guitar Hero and Rock Band justice through my video game.  I worked really hard on this project and I am glad to see my vision come to life.
+
+30-Second Video:
+
+[https://youtu.be/sFewX8T8Rtw?si=-MRNUhStarmw3MGr](https://youtu.be/sFewX8T8Rtw?si=-MRNUhStarmw3MGr)
