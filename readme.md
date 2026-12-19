@@ -8,10 +8,6 @@
 
 ![24775FD6-3303-4B21-A69F-3F11275ECEE4.png](24775FD6-3303-4B21-A69F-3F11275ECEE4.png)
 
-Architecture Diagram: 
-
-[Architecture Diagram.pdf](8-Bit%20Guitarist/Architecture_Diagram.pdf)
-
 Running the Game:
 
 [game.json](8-Bit%20Guitarist/game.json)
