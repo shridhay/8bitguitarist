@@ -1,0 +1,1755 @@
+[
+	{
+		"kind": "module",
+		"file": "source/gameapplication.d",
+		"members": [
+			{
+				"storageClass": [
+					"shared"
+				],
+				"line": 15,
+				"kind": "variable",
+				"originalType": "bool",
+				"char": 13,
+				"name": "playback",
+				"deco": "Ob",
+				"init": "false",
+				"protection": "public"
+			},
+			{
+				"storageClass": [
+					"shared"
+				],
+				"line": 16,
+				"kind": "variable",
+				"originalType": "bool",
+				"char": 13,
+				"name": "beatmaker",
+				"deco": "Ob",
+				"init": "false",
+				"protection": "public"
+			},
+			{
+				"storageClass": [
+					"shared"
+				],
+				"line": 17,
+				"kind": "variable",
+				"originalType": "bool",
+				"char": 13,
+				"name": "freeplay",
+				"deco": "Ob",
+				"init": "false",
+				"protection": "public"
+			},
+			{
+				"storageClass": [
+					"shared"
+				],
+				"line": 18,
+				"kind": "variable",
+				"originalType": "bool",
+				"char": 13,
+				"name": "looping",
+				"deco": "Ob",
+				"init": "false",
+				"protection": "public"
+			},
+			{
+				"storageClass": [
+					"shared"
+				],
+				"line": 19,
+				"kind": "variable",
+				"originalType": "bool",
+				"char": 13,
+				"name": "singleplayer",
+				"deco": "Ob",
+				"init": "false",
+				"protection": "public"
+			},
+			{
+				"storageClass": [
+					"shared"
+				],
+				"line": 20,
+				"kind": "variable",
+				"originalType": "bool",
+				"char": 13,
+				"name": "multiplayer",
+				"deco": "Ob",
+				"init": "false",
+				"protection": "public"
+			},
+			{
+				"storageClass": [
+					"shared"
+				],
+				"line": 21,
+				"kind": "variable",
+				"originalType": "ulong",
+				"char": 14,
+				"name": "setlistIndex",
+				"deco": "Om",
+				"init": "0LU",
+				"protection": "public"
+			},
+			{
+				"storageClass": [
+					"shared"
+				],
+				"line": 22,
+				"kind": "variable",
+				"originalType": "ulong",
+				"char": 14,
+				"name": "playeronescore",
+				"deco": "Om",
+				"init": "0LU",
+				"protection": "public"
+			},
+			{
+				"storageClass": [
+					"shared"
+				],
+				"line": 23,
+				"kind": "variable",
+				"originalType": "ulong",
+				"char": 14,
+				"name": "playertwoscore",
+				"deco": "Om",
+				"init": "0LU",
+				"protection": "public"
+			},
+			{
+				"line": 26,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"line": 27,
+						"kind": "variable",
+						"char": 22,
+						"name": "mManager",
+						"deco": "PS15resourcemanager15ResourceManager",
+						"init": "&ResourceManager(null, null)",
+						"protection": "public",
+						"offset": 0
+					}
+				],
+				"name": "AppState",
+				"protection": "public",
+				"comment": "AppState struct contains the ResourceManager.\n"
+			},
+			{
+				"line": 30,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"line": 31,
+						"kind": "variable",
+						"char": 14,
+						"name": "mArgs",
+						"deco": "AAya",
+						"protection": "public",
+						"offset": 0
+					},
+					{
+						"line": 32,
+						"kind": "variable",
+						"char": 14,
+						"name": "setlist",
+						"deco": "AAya",
+						"protection": "public",
+						"offset": 16
+					},
+					{
+						"line": 33,
+						"kind": "variable",
+						"char": 17,
+						"name": "mWindow",
+						"deco": "PS3sdl5video10SDL_Window",
+						"init": "null",
+						"protection": "public",
+						"offset": 32
+					},
+					{
+						"line": 34,
+						"kind": "variable",
+						"char": 19,
+						"name": "mRenderer",
+						"deco": "PS3sdl6render12SDL_Renderer",
+						"init": "null",
+						"protection": "public",
+						"offset": 40
+					},
+					{
+						"line": 35,
+						"kind": "variable",
+						"char": 18,
+						"name": "mSurface",
+						"deco": "PS3sdl7surface11SDL_Surface",
+						"init": "null",
+						"protection": "public",
+						"offset": 48
+					},
+					{
+						"line": 36,
+						"kind": "variable",
+						"char": 18,
+						"name": "mTexture",
+						"deco": "PS3sdl6render11SDL_Texture",
+						"init": "null",
+						"protection": "public",
+						"offset": 56
+					},
+					{
+						"line": 37,
+						"kind": "variable",
+						"char": 15,
+						"name": "mRectangle",
+						"deco": "S3sdl4rect9SDL_FRect",
+						"protection": "public",
+						"offset": 64
+					},
+					{
+						"line": 38,
+						"kind": "variable",
+						"char": 10,
+						"name": "mGameIsRunning",
+						"deco": "b",
+						"init": "true",
+						"protection": "public",
+						"offset": 80
+					},
+					{
+						"line": 39,
+						"kind": "variable",
+						"char": 17,
+						"name": "inputwav",
+						"deco": "S12audioformats6stream11AudioStream",
+						"protection": "public",
+						"offset": 88
+					},
+					{
+						"line": 40,
+						"kind": "variable",
+						"char": 11,
+						"name": "song",
+						"deco": "S5sound5Sound",
+						"protection": "public",
+						"offset": 296
+					},
+					{
+						"line": 41,
+						"kind": "variable",
+						"char": 15,
+						"name": "stopwatch",
+						"deco": "S3std8datetime9stopwatch9StopWatch",
+						"protection": "public",
+						"offset": 352
+					},
+					{
+						"line": 42,
+						"kind": "variable",
+						"char": 11,
+						"name": "songlength",
+						"deco": "m",
+						"protection": "public",
+						"offset": 376
+					},
+					{
+						"line": 42,
+						"kind": "variable",
+						"char": 23,
+						"name": "songstart",
+						"deco": "m",
+						"protection": "public",
+						"offset": 384
+					},
+					{
+						"line": 43,
+						"kind": "variable",
+						"char": 12,
+						"name": "songsfilepath",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 392
+					},
+					{
+						"line": 43,
+						"kind": "variable",
+						"char": 27,
+						"name": "filepath",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 408
+					},
+					{
+						"line": 43,
+						"kind": "variable",
+						"char": 37,
+						"name": "wavfilepath",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 424
+					},
+					{
+						"line": 43,
+						"kind": "variable",
+						"char": 50,
+						"name": "jsonfilepath",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 440
+					},
+					{
+						"line": 43,
+						"kind": "variable",
+						"char": 64,
+						"name": "songname",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 456
+					},
+					{
+						"line": 43,
+						"kind": "variable",
+						"char": 74,
+						"name": "wavsongname",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 472
+					},
+					{
+						"line": 44,
+						"kind": "variable",
+						"char": 18,
+						"name": "PlayerOneGreenNotes",
+						"deco": "APS10gameobject9GreenNote",
+						"protection": "public",
+						"offset": 488
+					},
+					{
+						"line": 44,
+						"kind": "variable",
+						"char": 39,
+						"name": "PlayerTwoGreenNotes",
+						"deco": "APS10gameobject9GreenNote",
+						"protection": "public",
+						"offset": 504
+					},
+					{
+						"line": 45,
+						"kind": "variable",
+						"char": 16,
+						"name": "PlayerOneRedNotes",
+						"deco": "APS10gameobject7RedNote",
+						"protection": "public",
+						"offset": 520
+					},
+					{
+						"line": 45,
+						"kind": "variable",
+						"char": 35,
+						"name": "PlayerTwoRedNotes",
+						"deco": "APS10gameobject7RedNote",
+						"protection": "public",
+						"offset": 536
+					},
+					{
+						"line": 46,
+						"kind": "variable",
+						"char": 19,
+						"name": "PlayerOneYellowNotes",
+						"deco": "APS10gameobject10YellowNote",
+						"protection": "public",
+						"offset": 552
+					},
+					{
+						"line": 46,
+						"kind": "variable",
+						"char": 41,
+						"name": "PlayerTwoYellowNotes",
+						"deco": "APS10gameobject10YellowNote",
+						"protection": "public",
+						"offset": 568
+					},
+					{
+						"line": 47,
+						"kind": "variable",
+						"char": 17,
+						"name": "PlayerOneBlueNotes",
+						"deco": "APS10gameobject8BlueNote",
+						"protection": "public",
+						"offset": 584
+					},
+					{
+						"line": 47,
+						"kind": "variable",
+						"char": 37,
+						"name": "PlayerTwoBlueNotes",
+						"deco": "APS10gameobject8BlueNote",
+						"protection": "public",
+						"offset": 600
+					},
+					{
+						"line": 48,
+						"kind": "variable",
+						"char": 19,
+						"name": "PlayerOneOrangeNotes",
+						"deco": "APS10gameobject10OrangeNote",
+						"protection": "public",
+						"offset": 616
+					},
+					{
+						"line": 48,
+						"kind": "variable",
+						"char": 41,
+						"name": "PlayerTwoOrangeNotes",
+						"deco": "APS10gameobject10OrangeNote",
+						"protection": "public",
+						"offset": 632
+					},
+					{
+						"line": 51,
+						"kind": "variable",
+						"char": 13,
+						"name": "greenchannel",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 648
+					},
+					{
+						"line": 51,
+						"kind": "variable",
+						"char": 27,
+						"name": "redchannel",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 664
+					},
+					{
+						"line": 51,
+						"kind": "variable",
+						"char": 39,
+						"name": "yellowchannel",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 680
+					},
+					{
+						"line": 51,
+						"kind": "variable",
+						"char": 54,
+						"name": "bluechannel",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 696
+					},
+					{
+						"line": 51,
+						"kind": "variable",
+						"char": 67,
+						"name": "orangechannel",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 712
+					},
+					{
+						"line": 52,
+						"kind": "variable",
+						"char": 13,
+						"name": "PlayerOneGreenNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 728
+					},
+					{
+						"line": 52,
+						"kind": "variable",
+						"char": 37,
+						"name": "PlayerOneRedNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 744
+					},
+					{
+						"line": 52,
+						"kind": "variable",
+						"char": 59,
+						"name": "PlayerOneYellowNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 760
+					},
+					{
+						"line": 52,
+						"kind": "variable",
+						"char": 84,
+						"name": "PlayerOneBlueNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 776
+					},
+					{
+						"line": 52,
+						"kind": "variable",
+						"char": 107,
+						"name": "PlayerOneOrangeNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 792
+					},
+					{
+						"line": 53,
+						"kind": "variable",
+						"char": 13,
+						"name": "PlayerTwoGreenNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 808
+					},
+					{
+						"line": 53,
+						"kind": "variable",
+						"char": 37,
+						"name": "PlayerTwoRedNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 824
+					},
+					{
+						"line": 53,
+						"kind": "variable",
+						"char": 59,
+						"name": "PlayerTwoYellowNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 840
+					},
+					{
+						"line": 53,
+						"kind": "variable",
+						"char": 84,
+						"name": "PlayerTwoBlueNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 856
+					},
+					{
+						"line": 53,
+						"kind": "variable",
+						"char": 107,
+						"name": "PlayerTwoOrangeNoteList",
+						"deco": "Am",
+						"protection": "public",
+						"offset": 872
+					},
+					{
+						"line": 54,
+						"kind": "variable",
+						"char": 12,
+						"name": "PlayerOneGreenNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 888
+					},
+					{
+						"line": 54,
+						"kind": "variable",
+						"char": 38,
+						"name": "PlayerOneRedNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 904
+					},
+					{
+						"line": 54,
+						"kind": "variable",
+						"char": 62,
+						"name": "PlayerOneYellowNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 920
+					},
+					{
+						"line": 54,
+						"kind": "variable",
+						"char": 89,
+						"name": "PlayerOneBlueNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 936
+					},
+					{
+						"line": 54,
+						"kind": "variable",
+						"char": 114,
+						"name": "PlayerOneOrangeNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 952
+					},
+					{
+						"line": 55,
+						"kind": "variable",
+						"char": 12,
+						"name": "PlayerTwoGreenNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 968
+					},
+					{
+						"line": 55,
+						"kind": "variable",
+						"char": 38,
+						"name": "PlayerTwoRedNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 984
+					},
+					{
+						"line": 55,
+						"kind": "variable",
+						"char": 62,
+						"name": "PlayerTwoYellowNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 1000
+					},
+					{
+						"line": 55,
+						"kind": "variable",
+						"char": 89,
+						"name": "PlayerTwoBlueNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 1016
+					},
+					{
+						"line": 55,
+						"kind": "variable",
+						"char": 114,
+						"name": "PlayerTwoOrangeNotesAlive",
+						"deco": "Ab",
+						"protection": "public",
+						"offset": 1032
+					},
+					{
+						"line": 56,
+						"kind": "variable",
+						"char": 12,
+						"name": "greenopennote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1048
+					},
+					{
+						"line": 56,
+						"kind": "variable",
+						"char": 27,
+						"name": "redopennote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1064
+					},
+					{
+						"line": 56,
+						"kind": "variable",
+						"char": 40,
+						"name": "yellowopennote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1080
+					},
+					{
+						"line": 56,
+						"kind": "variable",
+						"char": 56,
+						"name": "blueopennote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1096
+					},
+					{
+						"line": 56,
+						"kind": "variable",
+						"char": 70,
+						"name": "orangeopennote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1112
+					},
+					{
+						"line": 57,
+						"kind": "variable",
+						"char": 12,
+						"name": "greenclosednote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1128
+					},
+					{
+						"line": 57,
+						"kind": "variable",
+						"char": 29,
+						"name": "redclosednote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1144
+					},
+					{
+						"line": 57,
+						"kind": "variable",
+						"char": 44,
+						"name": "yellowclosednote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1160
+					},
+					{
+						"line": 57,
+						"kind": "variable",
+						"char": 62,
+						"name": "blueclosednote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1176
+					},
+					{
+						"line": 57,
+						"kind": "variable",
+						"char": 78,
+						"name": "orangeclosednote",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1192
+					},
+					{
+						"line": 58,
+						"kind": "variable",
+						"char": 12,
+						"name": "singleStrumbar",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1208
+					},
+					{
+						"line": 58,
+						"kind": "variable",
+						"char": 28,
+						"name": "doubleStrumbar",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 1224
+					},
+					{
+						"line": 60,
+						"kind": "variable",
+						"char": 14,
+						"name": "mAppState",
+						"deco": "S15gameapplication8AppState",
+						"protection": "public",
+						"offset": 1240
+					},
+					{
+						"line": 61,
+						"kind": "variable",
+						"char": 22,
+						"name": "mManager",
+						"deco": "PS15resourcemanager15ResourceManager",
+						"protection": "public",
+						"offset": 1248
+					},
+					{
+						"storageClass": [
+							"const"
+						],
+						"line": 63,
+						"kind": "variable",
+						"originalType": "int",
+						"char": 15,
+						"name": "SCREEN_FPS",
+						"deco": "xi",
+						"init": "60",
+						"protection": "public",
+						"offset": 1256
+					},
+					{
+						"storageClass": [
+							"const"
+						],
+						"line": 64,
+						"kind": "variable",
+						"originalType": "int",
+						"char": 12,
+						"name": "SCREEN_TICK_PER_FRAME",
+						"deco": "xi",
+						"init": "16",
+						"protection": "public",
+						"offset": 1260
+					},
+					{
+						"parameters": [
+							{
+								"deco": "Aya",
+								"name": "title"
+							},
+							{
+								"deco": "AAya",
+								"name": "args"
+							}
+						],
+						"line": 69,
+						"kind": "constructor",
+						"originalType": "ref (string title, string[] args)",
+						"char": 5,
+						"name": "this",
+						"deco": "FNcAyaAQeZS15gameapplication15GameApplication",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 77
+					},
+					{
+						"line": 82,
+						"kind": "destructor",
+						"char": 5,
+						"name": "~this",
+						"deco": "FZv",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 90
+					},
+					{
+						"parameters": [
+							{
+								"deco": "m",
+								"name": "low"
+							},
+							{
+								"deco": "m",
+								"name": "high"
+							},
+							{
+								"deco": "AAya",
+								"name": "strs"
+							}
+						],
+						"line": 92,
+						"kind": "function",
+						"char": 11,
+						"name": "input",
+						"deco": "FmmAAyaZm",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 137
+					},
+					{
+						"parameters": [
+							{
+								"deco": "Aya",
+								"name": "filename"
+							}
+						],
+						"line": 139,
+						"kind": "function",
+						"char": 10,
+						"name": "LoadGame",
+						"deco": "FAyaZv",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 350
+					},
+					{
+						"line": 352,
+						"kind": "function",
+						"char": 10,
+						"name": "writetodisk",
+						"deco": "FZv",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 376
+					},
+					{
+						"line": 379,
+						"kind": "function",
+						"char": 10,
+						"name": "Input",
+						"deco": "FZv",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 845
+					},
+					{
+						"line": 847,
+						"kind": "function",
+						"char": 10,
+						"name": "Update",
+						"deco": "FZv",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 1079
+					},
+					{
+						"line": 1083,
+						"kind": "function",
+						"char": 10,
+						"name": "Render",
+						"deco": "FZv",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 1174
+					},
+					{
+						"line": 1177,
+						"kind": "function",
+						"char": 10,
+						"name": "AdvanceFrame",
+						"deco": "FZv",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 1181
+					},
+					{
+						"line": 1189,
+						"kind": "function",
+						"char": 10,
+						"name": "RunLoop",
+						"deco": "FZv",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 1299,
+						"comment": "Run our main game loop\n"
+					},
+					{
+						"line": 82,
+						"kind": "destructor",
+						"originalType": "nothrow @nogc void()",
+						"char": 5,
+						"name": "~this",
+						"deco": "FNbNiZv",
+						"protection": "public"
+					},
+					{
+						"line": 82,
+						"kind": "destructor",
+						"originalType": "void()",
+						"char": 5,
+						"name": "~this",
+						"deco": "FZv",
+						"protection": "public"
+					},
+					{
+						"kind": "alias",
+						"protection": "public",
+						"name": "~this"
+					}
+				],
+				"name": "GameApplication",
+				"protection": "public"
+			}
+		],
+		"comment": "@file:gameapplication.d\n",
+		"name": "gameapplication"
+	},
+	{
+		"kind": "module",
+		"file": "source/sdl_abstraction.d",
+		"members": [],
+		"comment": "@file: sdl_abstraction.d\n",
+		"name": "sdl_abstraction"
+	},
+	{
+		"kind": "module",
+		"file": "source/resourcemanager.d",
+		"members": [
+			{
+				"line": 6,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"parameters": [
+							{
+								"deco": "Aya",
+								"name": "filename"
+							}
+						],
+						"line": 12,
+						"kind": "function",
+						"char": 10,
+						"name": "SaveImageResource",
+						"deco": "FAyaZb",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 19,
+						"comment": " This function saves an image (sprite) resource to the resource manager.\n"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "Aya",
+								"name": "filename"
+							}
+						],
+						"line": 25,
+						"kind": "function",
+						"char": 18,
+						"name": "LoadImageResource",
+						"deco": "FAyaZPS3sdl7surface11SDL_Surface",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 31,
+						"comment": " This function loads an image (sprite) resource from the resource manager.\n"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "Aya",
+								"name": "filename"
+							},
+							{
+								"deco": "S3sdl5audio13SDL_AudioSpec",
+								"name": "audioSpec"
+							},
+							{
+								"deco": "Ph",
+								"name": "waveData"
+							},
+							{
+								"deco": "k",
+								"name": "waveDataLength"
+							}
+						],
+						"line": 37,
+						"kind": "function",
+						"char": 10,
+						"name": "SaveAudioResource",
+						"deco": "FAyaS3sdl5audio13SDL_AudioSpecPhkZb",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 46,
+						"comment": " This function saves an audio (wavfile) resource to the resource manager.\n"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "Aya",
+								"name": "filename"
+							}
+						],
+						"line": 52,
+						"kind": "function",
+						"char": 44,
+						"name": "LoadAudioResource",
+						"deco": "FAyaZS3std8typecons__T5TupleTPS3sdl5audio15SDL_AudioStreamTPhTkZQBq",
+						"protection": "public",
+						"endchar": 5,
+						"endline": 59,
+						"comment": " This function loads an audio (wavfile) resource from the resource manager.\n"
+					}
+				],
+				"name": "ResourceManager",
+				"protection": "public"
+			}
+		],
+		"name": "resourcemanager"
+	},
+	{
+		"kind": "module",
+		"file": "source/sound.d",
+		"members": [
+			{
+				"line": 11,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"line": 13,
+						"kind": "variable",
+						"char": 11,
+						"name": "mFilepath",
+						"deco": "Aya",
+						"protection": "public",
+						"offset": 0
+					},
+					{
+						"line": 16,
+						"kind": "variable",
+						"char": 20,
+						"name": "mStream",
+						"deco": "PS3sdl5audio15SDL_AudioStream",
+						"protection": "public",
+						"offset": 16,
+						"comment": "Properties of the Wave File that is loaded.\n"
+					},
+					{
+						"line": 17,
+						"kind": "variable",
+						"char": 17,
+						"name": "mAudioSpec",
+						"deco": "S3sdl5audio13SDL_AudioSpec",
+						"protection": "public",
+						"offset": 24
+					},
+					{
+						"line": 18,
+						"kind": "variable",
+						"char": 17,
+						"name": "mWaveData",
+						"deco": "Ph",
+						"protection": "public",
+						"offset": 40
+					},
+					{
+						"line": 19,
+						"kind": "variable",
+						"char": 17,
+						"name": "mWaveDataLength",
+						"deco": "k",
+						"protection": "public",
+						"offset": 48
+					},
+					{
+						"parameters": [
+							{
+								"deco": "Aya",
+								"name": "filepath"
+							}
+						],
+						"line": 22,
+						"kind": "constructor",
+						"originalType": "ref (string filepath)",
+						"char": 3,
+						"name": "this",
+						"deco": "FNcAyaZS5sound5Sound",
+						"protection": "public",
+						"endchar": 3,
+						"endline": 31,
+						"comment": "Constructor\n"
+					},
+					{
+						"line": 33,
+						"kind": "function",
+						"char": 8,
+						"name": "ResumeSound",
+						"deco": "FZv",
+						"protection": "public",
+						"endchar": 3,
+						"endline": 37
+					},
+					{
+						"parameters": [
+							{
+								"deco": "b",
+								"name": "loop"
+							}
+						],
+						"line": 40,
+						"kind": "function",
+						"char": 8,
+						"name": "PlaySound",
+						"deco": "FbZv",
+						"protection": "public",
+						"endchar": 3,
+						"endline": 57,
+						"comment": "PlaySound\n"
+					},
+					{
+						"line": 63,
+						"kind": "function",
+						"char": 10,
+						"name": "getFilepath",
+						"deco": "FZAya",
+						"protection": "public",
+						"endchar": 3,
+						"endline": 65,
+						"comment": " This function returns the string filepath of the Sound struct.\n"
+					},
+					{
+						"line": 71,
+						"kind": "function",
+						"char": 17,
+						"name": "getAudioSpec",
+						"deco": "FZS3sdl5audio13SDL_AudioSpec",
+						"protection": "public",
+						"endchar": 3,
+						"endline": 73,
+						"comment": " This function returns the Audiospec in SDL_AudioSpec of the Sound struct.\n"
+					},
+					{
+						"line": 79,
+						"kind": "function",
+						"char": 10,
+						"name": "getWaveData",
+						"deco": "FZPh",
+						"protection": "public",
+						"endchar": 3,
+						"endline": 81,
+						"comment": " This function returns the wavedata in ubyte* of the Sound struct.\n"
+					},
+					{
+						"line": 87,
+						"kind": "function",
+						"char": 8,
+						"name": "getWaveDataLength",
+						"deco": "FZk",
+						"protection": "public",
+						"endchar": 3,
+						"endline": 89,
+						"comment": " This function returns the wave data length in uint of the Sound struct.\n"
+					}
+				],
+				"name": "Sound",
+				"protection": "public",
+				"comment": "Note: In your resource manager you may consider\n      storing a 'id' or otherwise using the 'filepath'\n      as the key\n"
+			}
+		],
+		"name": "sound"
+	},
+	{
+		"kind": "module",
+		"file": "source/gameobject.d",
+		"members": [
+			{
+				"line": 16,
+				"kind": "enum",
+				"char": 1,
+				"members": [
+					{
+						"line": 16,
+						"kind": "enum member",
+						"char": 18,
+						"name": "TRANSFORM",
+						"protection": "public",
+						"value": "0"
+					},
+					{
+						"line": 16,
+						"kind": "enum member",
+						"char": 29,
+						"name": "TEXTURE",
+						"protection": "public",
+						"value": "1"
+					},
+					{
+						"line": 16,
+						"kind": "enum member",
+						"char": 38,
+						"name": "TEXTURE_ANIMATED",
+						"protection": "public",
+						"value": "2"
+					}
+				],
+				"name": "COMPONENTS",
+				"protection": "public",
+				"baseDeco": "i"
+			},
+			{
+				"parameters": [
+					{
+						"kind": "type",
+						"name": "T"
+					}
+				],
+				"line": 18,
+				"kind": "template",
+				"char": 7,
+				"members": [
+					{
+						"kind": "variable",
+						"type": "T",
+						"char": 4,
+						"line": 19,
+						"name": "data"
+					},
+					{
+						"kind": "variable",
+						"type": "SDL_Texture*",
+						"char": 19,
+						"line": 20,
+						"name": "mTexture"
+					},
+					{
+						"kind": "variable",
+						"type": "SDL_FRect",
+						"char": 19,
+						"line": 21,
+						"name": "mRectangle"
+					},
+					{
+						"parameters": [
+							{
+								"type": "SDL_Renderer*",
+								"name": "renderer"
+							},
+							{
+								"type": "SDL_Surface*",
+								"name": "surface"
+							},
+							{
+								"deco": "d",
+								"default": "50",
+								"name": "x"
+							},
+							{
+								"deco": "d",
+								"default": "50",
+								"name": "y"
+							},
+							{
+								"deco": "d",
+								"default": "40",
+								"name": "w"
+							},
+							{
+								"deco": "d",
+								"default": "40",
+								"name": "h"
+							}
+						],
+						"line": 24,
+						"kind": "constructor",
+						"char": 5,
+						"name": "this",
+						"type": "(SDL_Renderer* renderer, SDL_Surface* surface, double x = 50, double y = 50, double w = 40, double h = 40)",
+						"endchar": 5,
+						"endline": 35,
+						"comment": "Constructor for a sprite with an image filepath\n"
+					},
+					{
+						"line": 41,
+						"kind": "destructor",
+						"char": 5,
+						"name": "~this",
+						"endchar": 5,
+						"endline": 43
+					},
+					{
+						"parameters": [
+							{
+								"type": "SDL_Renderer*",
+								"name": "renderer"
+							},
+							{
+								"deco": "d",
+								"default": "0",
+								"name": "x"
+							},
+							{
+								"deco": "d",
+								"default": "0",
+								"name": "y"
+							},
+							{
+								"deco": "d",
+								"default": "32",
+								"name": "w"
+							},
+							{
+								"deco": "d",
+								"default": "32",
+								"name": "h"
+							}
+						],
+						"line": 47,
+						"kind": "function",
+						"char": 10,
+						"name": "Render",
+						"type": "void(SDL_Renderer* renderer, double x = 0, double y = 0, double w = 32, double h = 32)",
+						"endchar": 5,
+						"endline": 55,
+						"comment": "Function to render a sprite object.\n"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "i",
+								"name": "x"
+							},
+							{
+								"deco": "i",
+								"name": "y"
+							}
+						],
+						"line": 59,
+						"kind": "function",
+						"char": 10,
+						"name": "SetPosition",
+						"type": "void(int x, int y)",
+						"endchar": 5,
+						"endline": 62,
+						"comment": "Function to set the position of a sprite object.\n"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "f",
+								"name": "w"
+							},
+							{
+								"deco": "f",
+								"name": "h"
+							}
+						],
+						"line": 66,
+						"kind": "function",
+						"char": 10,
+						"name": "SetSpriteDimensions",
+						"type": "void(float w, float h)",
+						"endchar": 5,
+						"endline": 69,
+						"comment": "Function to set the height and width of a sprite object.\n"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "i",
+								"name": "x"
+							}
+						],
+						"line": 73,
+						"kind": "function",
+						"char": 10,
+						"name": "setX",
+						"type": "void(int x)",
+						"endchar": 39,
+						"endline": 73,
+						"comment": "Function to set the x-coordinate of a sprite object.\n"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "i",
+								"name": "y"
+							}
+						],
+						"line": 77,
+						"kind": "function",
+						"char": 10,
+						"name": "setY",
+						"type": "void(int y)",
+						"endchar": 39,
+						"endline": 77,
+						"comment": "Function to set the y-coordinate of a sprite object.\n"
+					},
+					{
+						"line": 81,
+						"kind": "function",
+						"char": 11,
+						"name": "getX",
+						"type": "float()",
+						"endchar": 38,
+						"endline": 81,
+						"comment": "Function to return the x-coordinate of a sprite object.\n"
+					},
+					{
+						"line": 85,
+						"kind": "function",
+						"char": 11,
+						"name": "getY",
+						"type": "float()",
+						"endchar": 38,
+						"endline": 85,
+						"comment": "Function to return the y-coordinate of a sprite object.\n"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "d",
+								"name": "delta"
+							}
+						],
+						"line": 89,
+						"kind": "function",
+						"char": 10,
+						"name": "goUp",
+						"type": "void(double delta)",
+						"endchar": 73,
+						"endline": 89,
+						"comment": "Function to move a sprite object up in the video game.\n"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "d",
+								"name": "delta"
+							}
+						],
+						"line": 93,
+						"kind": "function",
+						"char": 10,
+						"name": "goDown",
+						"type": "void(double delta)",
+						"endchar": 77,
+						"endline": 93,
+						"comment": "Function to move a sprite object down in the video game.\n"
+					}
+				],
+				"name": "ComponentSystem",
+				"protection": "public"
+			},
+			{
+				"line": 97,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"kind": "mixin",
+						"line": 99,
+						"protection": "public",
+						"char": 2,
+						"comment": "Reimplement component system here...\n",
+						"name": "ComponentSystem!int"
+					},
+					{
+						"kind": "alias",
+						"protection": "public",
+						"name": "~this"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "S10gameobject9GreenNote",
+								"name": "p"
+							}
+						],
+						"line": 97,
+						"kind": "generated function",
+						"originalType": "ref GreenNote(GreenNote p) return",
+						"char": 1,
+						"name": "opAssign",
+						"deco": "FNcNjS10gameobject9GreenNoteZQy",
+						"protection": "public"
+					}
+				],
+				"name": "GreenNote",
+				"protection": "public"
+			},
+			{
+				"line": 102,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"kind": "mixin",
+						"line": 104,
+						"protection": "public",
+						"char": 2,
+						"comment": "Reimplement component system here...\n",
+						"name": "ComponentSystem!int"
+					},
+					{
+						"kind": "alias",
+						"protection": "public",
+						"name": "~this"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "S10gameobject7RedNote",
+								"name": "p"
+							}
+						],
+						"line": 102,
+						"kind": "generated function",
+						"originalType": "ref RedNote(RedNote p) return",
+						"char": 1,
+						"name": "opAssign",
+						"deco": "FNcNjS10gameobject7RedNoteZQw",
+						"protection": "public"
+					}
+				],
+				"name": "RedNote",
+				"protection": "public"
+			},
+			{
+				"line": 107,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"kind": "mixin",
+						"line": 109,
+						"protection": "public",
+						"char": 2,
+						"comment": "Reimplement component system here...\n",
+						"name": "ComponentSystem!int"
+					},
+					{
+						"kind": "alias",
+						"protection": "public",
+						"name": "~this"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "S10gameobject10YellowNote",
+								"name": "p"
+							}
+						],
+						"line": 107,
+						"kind": "generated function",
+						"originalType": "ref YellowNote(YellowNote p) return",
+						"char": 1,
+						"name": "opAssign",
+						"deco": "FNcNjS10gameobject10YellowNoteZQBa",
+						"protection": "public"
+					}
+				],
+				"name": "YellowNote",
+				"protection": "public"
+			},
+			{
+				"line": 112,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"kind": "mixin",
+						"line": 114,
+						"protection": "public",
+						"char": 2,
+						"comment": "Reimplement component system here...\n",
+						"name": "ComponentSystem!int"
+					},
+					{
+						"kind": "alias",
+						"protection": "public",
+						"name": "~this"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "S10gameobject8BlueNote",
+								"name": "p"
+							}
+						],
+						"line": 112,
+						"kind": "generated function",
+						"originalType": "ref BlueNote(BlueNote p) return",
+						"char": 1,
+						"name": "opAssign",
+						"deco": "FNcNjS10gameobject8BlueNoteZQx",
+						"protection": "public"
+					}
+				],
+				"name": "BlueNote",
+				"protection": "public"
+			},
+			{
+				"line": 117,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"kind": "mixin",
+						"line": 119,
+						"protection": "public",
+						"char": 2,
+						"comment": "Reimplement component system here...\n",
+						"name": "ComponentSystem!int"
+					},
+					{
+						"kind": "alias",
+						"protection": "public",
+						"name": "~this"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "S10gameobject10OrangeNote",
+								"name": "p"
+							}
+						],
+						"line": 117,
+						"kind": "generated function",
+						"originalType": "ref OrangeNote(OrangeNote p) return",
+						"char": 1,
+						"name": "opAssign",
+						"deco": "FNcNjS10gameobject10OrangeNoteZQBa",
+						"protection": "public"
+					}
+				],
+				"name": "OrangeNote",
+				"protection": "public"
+			},
+			{
+				"line": 122,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"kind": "mixin",
+						"line": 124,
+						"protection": "public",
+						"char": 2,
+						"comment": "Reimplement component system here...\n",
+						"name": "ComponentSystem!int"
+					},
+					{
+						"kind": "alias",
+						"protection": "public",
+						"name": "~this"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "S10gameobject14SingleStrumbar",
+								"name": "p"
+							}
+						],
+						"line": 122,
+						"kind": "generated function",
+						"originalType": "ref SingleStrumbar(SingleStrumbar p) return",
+						"char": 1,
+						"name": "opAssign",
+						"deco": "FNcNjS10gameobject14SingleStrumbarZQBe",
+						"protection": "public"
+					}
+				],
+				"name": "SingleStrumbar",
+				"protection": "public"
+			},
+			{
+				"line": 127,
+				"kind": "struct",
+				"char": 1,
+				"members": [
+					{
+						"kind": "mixin",
+						"line": 129,
+						"protection": "public",
+						"char": 2,
+						"comment": "Reimplement component system here...\n",
+						"name": "ComponentSystem!int"
+					},
+					{
+						"kind": "alias",
+						"protection": "public",
+						"name": "~this"
+					},
+					{
+						"parameters": [
+							{
+								"deco": "S10gameobject14DoubleStrumbar",
+								"name": "p"
+							}
+						],
+						"line": 127,
+						"kind": "generated function",
+						"originalType": "ref DoubleStrumbar(DoubleStrumbar p) return",
+						"char": 1,
+						"name": "opAssign",
+						"deco": "FNcNjS10gameobject14DoubleStrumbarZQBe",
+						"protection": "public"
+					}
+				],
+				"name": "DoubleStrumbar",
+				"protection": "public"
+			}
+		],
+		"name": "gameobject"
+	}
+]

@@ -1,0 +1,13 @@
+{
+	"description": "A minimal D application.",
+	"dependencies": {
+		"audio-formats": "~>3.1.0",
+		"bindbc-sdl": "~>2.2.0"
+	},
+	"authors": [
+		"hridhay"
+	],
+	"copyright": "Copyright © 2026, hridhay",
+	"license": "proprietary",
+	"name": "prog_sdl"
+}
