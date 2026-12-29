@@ -1,6 +1,6 @@
 # 8-Bit Guitarist
 
-This is an 8-bit retro video game that can be played through the Guitar Hero / Rockband guitars.  
+This is an 8-bit retro video game that can be played through the Guitar Hero & Rockband guitars or a keyboard.
 
 [https://youtu.be/MLVWEoyJiLY](https://youtu.be/MLVWEoyJiLY)
 
