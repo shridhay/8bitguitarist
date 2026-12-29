@@ -6,10 +6,6 @@ This is an 8-bit retro video game that can be played through the Guitar Hero & R
 
 ![B4DBBA18-AAE6-4F33-89F4-C3FE5B2BDA1D.png](images/B4DBBA18-AAE6-4F33-89F4-C3FE5B2BDA1D.png)
 
-![970B1DE8-C7E2-419D-BF21-E8987CBD8EA6.png](images/970B1DE8-C7E2-419D-BF21-E8987CBD8EA6.png)
-
-![24775FD6-3303-4B21-A69F-3F11275ECEE4.png](images/24775FD6-3303-4B21-A69F-3F11275ECEE4.png)
-
 Running the Game:
 
 [game.json](game.json)
